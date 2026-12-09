@@ -1,0 +1,27 @@
+{
+  "name": "EdgeFX — Trading Analysis",
+  "short_name": "EdgeFX",
+  "description": "আপনার চার্ট, আপনার স্ট্র্যাটেজি। লাইভ ক্রিপ্টো চার্ট, ফরেক্স, স্টক ও কমোডিটি বিশ্লেষণ করুন এবং পেপার ট্রেডিং অনুশীলন করুন।",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101316",
+  "theme_color": "#101316",
+  "categories": ["finance", "business"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
